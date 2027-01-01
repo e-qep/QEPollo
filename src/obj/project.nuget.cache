@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "c3OPDDVYQFY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\fuall\\Downloads\\Apollo-3.0\\Apollo-3.0-modded\\src\\BssOverlay.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\fuall\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.15\\microsoft.net.illink.tasks.10.0.15.nupkg.sha512",
+    "C:\\Users\\fuall\\.nuget\\packages\\microsoft.web.webview2\\1.0.4443.33\\microsoft.web.webview2.1.0.4443.33.nupkg.sha512",
+    "C:\\Users\\fuall\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.15\\microsoft.netcore.app.runtime.win-x64.10.0.15.nupkg.sha512",
+    "C:\\Users\\fuall\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.15\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.15.nupkg.sha512",
+    "C:\\Users\\fuall\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.15\\microsoft.aspnetcore.app.runtime.win-x64.10.0.15.nupkg.sha512",
+    "C:\\Users\\fuall\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.87\\microsoft.windows.sdk.net.ref.10.0.19041.87.nupkg.sha512"
+  ],
+  "logs": []
+}
